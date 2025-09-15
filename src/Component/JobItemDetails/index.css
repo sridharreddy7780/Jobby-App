@@ -1,0 +1,86 @@
+.job-detail-page {
+  background-color: #272727;
+  margin: 3vh;
+  border-radius: 3px;
+  width: 100%;
+  min-height: 80vh;
+  padding: 25px;
+  color: white;
+}
+.job_details-container {
+  background-color: black;
+  min-height: 90vh;
+}
+.skill-list {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  min-width: 30%;
+  margin: 1vh;
+}
+
+.skill-name {
+  margin-top: 0px;
+  margin-left: 0px;
+  padding: 4px;
+}
+
+.skill-image {
+  width: 5vh;
+  height: 3vh;
+  margin-right: 0px;
+  padding: 4px;
+}
+
+.unorder-list {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  color: white;
+  margin: 2vh;
+}
+
+.life-at-company-image {
+  width: 20vh;
+  height: 20vh;
+  margin: 10px;
+}
+
+.life-at-company {
+  display: flex;
+  justify-content: space-around;
+  margin: 5px;
+  color: white;
+  font-size: 16px;
+}
+
+.similar-container {
+  min-height: 20vh;
+  color: beige;
+  display: flex;
+  flex-direction: column;
+  font-size: 12px;
+  background-color: #272727;
+  border-radius: 3px;
+  max-width: 35vh;
+  padding: 5px;
+  margin: 5px;
+}
+
+similar-jobs {
+  display: flex;
+  flex-direction: row !important;
+  color: white;
+  margin: 1vh;
+  min-width: 100vh;
+}
+.description-list {
+  list-style-type: none;
+}
+
+.similar-jobs-contaner-route {
+  display: flex;
+  flex-direction: row;
+}

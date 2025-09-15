@@ -1,0 +1,38 @@
+.logout-desktop-btn {
+  text-align: center;
+  color: white;
+  background-color: #6366f1;
+  border-radius: 4px;
+  padding: 5px;
+  padding-left: 15px;
+  padding-right: 15px;
+  border: none;
+}
+
+.header-component {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: #272727;
+  min-height: 10vh;
+}
+
+.logo {
+  width: 10vh;
+  height: 5vh;
+}
+
+.route-list {
+  display: flex;
+  list-style-type: none;
+}
+
+.lists {
+  color: aliceblue;
+  padding-left: 2vh;
+  text-decoration: none;
+}
+
+.link-desgin {
+  text-decoration: none;
+}
